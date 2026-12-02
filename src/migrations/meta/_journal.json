@@ -43,6 +43,13 @@
       "when": 1792423407189,
       "tag": "0005_pod_media_exif_verified_at",
       "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1796245537064,
+      "tag": "0006_auth_columns_catchup",
+      "breakpoints": true
     }
   ]
 }
