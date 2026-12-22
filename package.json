@@ -163,8 +163,6 @@
     "@statsig/react-bindings": "^3.33.5",
     "@statsig/session-replay": "^3.33.5",
     "@statsig/web-analytics": "^3.33.5",
-    "@supabase/ssr": "^0.8.0",
-    "@supabase/supabase-js": "^2.116.0",
     "@t3-oss/env-core": "^0.13.11",
     "@t3-oss/env-nextjs": "0.13.11",
     "@tabler/icons-react": "3.46.0",
